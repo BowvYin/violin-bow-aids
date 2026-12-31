@@ -32,6 +32,6 @@ For printing, the suggested material is ASA. Stand the nest on its ring and use 
 
 ## Credit and licence
 
-The guide is adapted from *PlayYourWay - Tiana's Bow Guide*, an adaptive violin bow guide by **IncLab** on [MakerWorld](https://makerworld.com/) (design `US7c8672d611b0bc`).
+The guide is adapted from [*PlayYourWay - Tiana's Bow Guide*](https://makerworld.com/en/models/3601079-playyourway-tiana-s-bow-guide), an adaptive violin bow guide by **IncLab** on MakerWorld.
 
 All files here use the same licence as that guide, [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/): give credit, no commercial use, and share changes under the same licence. See [LICENSE](LICENSE).
