@@ -1,6 +1,6 @@
 # Violin bow aids
 
-The guide helps keep the bow in its lane. The small key turns the guide's nut. The pinky nest gives your little finger a place to rest on the bow.
+The guide helps keep the bow in its lane. The small hollow key turns the guide's nut. The pinky nest gives your little finger a place to rest on the bow.
 
 | File | Size in mm | Status |
 |---|---|---|
@@ -20,7 +20,7 @@ The original guide used 0.2 mm layers, 3 walls, 15% infill and no supports. Thes
 2. Press both side plates against the fingerboard.
 3. Use the small key to tighten the nut.
 
-The key is slim enough to turn above the violin. Its socket leaves 0.25 mm around the four-lobed nut and has room inside for the end of the bolt.
+The key is slim enough to turn above the violin. **It is hollow:** the end of the bolt that sticks out past the nut goes up inside the key, so the key can sit fully on the nut. The socket leaves 0.25 mm around the four-lobed nut.
 
 ## Pinky nest
 
